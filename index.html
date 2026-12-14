@@ -28,7 +28,7 @@
 </head>
 
 
-<body class="m-0 w-full min-h-full font-sans">
+<body class="m-0 p-0 box-border w-full min-h-full font-sans">
 
     <header class="m-0 w-full p-0">
 
@@ -36,10 +36,10 @@
             
             <div class="flex items-center shrink-0">
                 <a href="index.html">
-                    <img src="img/logo.png" alt="Logo Klivio" width="100" height="50" class="block w-[100px] h-[50px] object-contain max-xl:w-[90px]">
+                    <img src="img/logo.png" alt="Logo Klivio" class="block w-[100px] h-[50px] object-contain">
                 </a>
             </div>
-            <img src="img/Icon-button-togglable-standard.png" id="menu-hamburger" alt="Ouvrir le menu" class="hidden max-xl:w-auto max-xl:flex max-xl:justify-around max-xl:cursor-pointer">
+            <img src="img/Icon-button-togglable-standard.png" id="menu-hamburger" alt="Ouvrir le menu" class="hidden max-xl:w-[auto] max-xl:flex max-xl:ml-auto max-xl:cursor-pointer">
 
             <div>
                 <a href="#formation" class="text-white w-[110px] h-[50px] no-underline font-medium text-xl text-center max-xl:hidden">Les formations</a>
@@ -224,7 +224,7 @@
                 </div>
 
                 <div class="w-[690px] m-[20px] p-[1px] min-w-0 leading-[36px] max-xl:w-full max-xl:my-[15px] max-xl:leading-[25px]">
-                    <img src="img/camille.webp" alt="Camille avis client" class="rounded-[50%]">
+                    <img src="img/camille.webp" alt="Camille avis client" class="rounded-[50%] max-xl:block max-xl:my-0 max-xl:mx-auto max-xl:mb-[5px]">
                     <h3 class="font-extrabold max-xl:text-center max-xl:mb-[5px]">Camille</h3>
                     <div class="max-xl:flex max-xl:justify-center max-xl:mb-[10px]">
                         <img src="img/5S-Note.png" alt="5-stars">
@@ -334,7 +334,7 @@
         </section>
 
         <section class="w-full p-[60px] text-center box-border max-xl:py-[35px] max-xl:px-[20px]" id="contact">
-            <h2 class="font-black text-navy text-[40px] leading-[36px] tracking-[-1.5%] uppercase after:content-[''] after:block after:w-[350px] after:h-px after:bg-[#44DD8A] after:mt-[35px] after:mx-auto max-xl:text-[25px] max-xl:text-center">Nous contacter</h2>
+            <h2 class="font-black text-navy text-[40px] leading-[36px] tracking-[-1.5%] uppercase after:content-[''] after:block after:w-[350px] after:h-px after:bg-[#44DD8A] after:mt-[35px] after:mx-auto max-xl:text-[30px] max-xl:text-center">Nous contacter</h2>
             <form method="post" class="flex flex-col gap-[50px] px-[200px] pt-[60px] max-xl:py-[30px] max-xl:p-[50px] max-xl:gap-[20px]">
                 <div class="flex justify-between gap-[10px] max-xl:flex-col max-xl:gap-[20px]">
                     <input type="text" aria-label="section contact mettez votre nom" name="nom" placeholder="Nom" class="w-[45%] h-[20px] p-[20px] text-white placeholder:text-white bg-navy border-0 font-normal text-[15px] tracking-[-1.5%] box-border placeholder:text-white max-xl:w-full">
@@ -349,13 +349,13 @@
 
     <footer class="bg-navy h-[490px] before:content-[''] before:block before:w-full before:h-[20px] before:bg-[linear-gradient(90.01deg,#44DD8A_2.38%,#18A0FB_100%)] max-xl:h-auto">
         
-        <section class="flex justify-between items-start w-[88%] m-auto pt-[70px]">
-            <div class="flex flex-row items-start justify-start gap-[150px] w-auto max-xl:flex-col max-xl:items-center max-xl:text-center max-xl:pt-[40px] max-xl:pb-[30px] max-xl:gap-[35px]">
-                <img src="img/logo.png" alt="logo footer" id="logo-footer" class="w-[245px] h-[87px] objectif-contain max-xl:w-[160px] max-xl:h-auto">
+        <section class="flex justify-between items-start w-full m-auto pt-[70px] max-xl:justify-center max-xl:items-center">
+            <div class="flex flex-row items-start justify-start gap-[150px] w-auto max-xl:flex-col max-xl:items-center max-xl:text-center max-xl:pt-[40px] max-xl:pb-[40px] max-xl:gap-[35px]">
+                <img src="img/logo.png" alt="logo footer" id="logo-footer" class="w-[245px] h-[87px] objectif-contain max-xl:flex max-xl:m-0 max-xl:mb-[50px]">
 
-                <div class="text-white ml-[100px] max-xl:flex-col max-xl:items-center max-xl:gap-[30px]">
+                <div class="text-white ml-[100px] max-xl:flex-col max-xl:items-center max-xl:text-center max-xl:ml-0 max-xl:gap-[30px]">
                     <h3 class="pb-[20px] font-bold text-[15px] leading-[24px] tracking-[1.5%] mt-[0] max-xl:mr-0 max-xl:ml-0 max-xl:text-center max-xl:text-center max-xl:text-[14px]">Mentions légales</h3>
-                    <ul class="list-none">
+                    <ul>
                         <li class="pb-[5px]">
                             <a href="CGU.html" class="no-underline text-inherit font-normal text-[15px] leanding-[24px] tracking-[-1.5%] max-xl:text-[13px]">CGU</a>
                         </li>
@@ -370,25 +370,28 @@
                         </li>
                     </ul>
                 </div>
-                <div class="text-white max-xl:text-left max-xl:my-0 max-xl:mx-auto">
-                    <h3 class="pb-[20px] font-bold text-[15px] leading-[24px] tracking-[1.5%] mt-[0] max-xl:text-center max-xl:text-[14px]">Coordonnées</h3>
 
-                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%]  max-xl:text-[13px]">
+                <div class="text-white ml-[100px] max-xl:flex-col max-xl:items-center max-xl:text-center max-xl:ml-0 max-xl:gap-[30px]">
+                    <h3 class="pb-[20px] font-bold text-[15px] leading-[24px] tracking-[1.5%] mt-[0] max-xl:mr-0 max-xl:ml-0 max-xl:text-center max-xl:text-center max-xl:text-[14px]">Coordonnées</h3>
+
+                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%]  max-xl:text-[13px] max-xl:text-left">
                         <img src="../img/marker-02.png" alt="icone-map" class="w-[25px] h-[25px] mr-[20px] objectif-contain">
                         <p>1 place de la république,<br>75003 Paris</p>
                     </div>
 
-                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%]  max-xl:text-[13px]">
+                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%]  max-xl:text-[13px]  max-xl:text-left">
                         <img src="../img/phone.png" alt="icone-tel" class="w-[25px] h-[25px] mr-[20px] objectif-contain">
                         <p>01.02.03.04.05</p>
                     </div>
 
-                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%] max-xl:text-[13px]">
+                    <div class="flex items-start pb-[5px] font-normal text-[15px] leading-[24px] tracking-[-1.5%] max-xl:text-[13px]  max-xl:text-left">
                         <img src="../img/mail-01.png" alt="icone-mail" class="w-[25px] h-[25px] mr-[20px] objectif-contain">
                         <p>contact@klivio.fr</p>
                     </div>
                 </div>
+
             </div>
+
             <div class="flex flex-col gap-[12px] max-xl:hidden">
                 <button class="w-[150px] h-[50px] border-0 p-[9px] rounded-md bg-white text-navy font-medium text-[15px] leading-[100%] traking-[-1.5%] cursor-pointer">Connexion</button>
                 <button class="w-[150px] h-[50px] border-0 p-[9px] rounded-md bg-gradient-to-r from-[#44DD8A]/80 to-[#15B7E2]/80 text-navy font-medium text-[15px] leading-[100%] traking-[-1.5%] cursor-pointer">Inscription</button>
